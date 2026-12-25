@@ -48,7 +48,7 @@ Mental model:
 - `Dockerfile`, `docker-compose.yml`, and `Makefile` are the main deployment
   path.
 - `pyproject.toml` uses `uv`; runtime dependencies are Flask, MongoEngine, and
-  Waitress. The dev dependency group currently only contains Flake8.
+  Waitress. The dev dependency group contains Ruff and pre-commit.
 
 There are no tests in the repository at the time this file was written.
 
